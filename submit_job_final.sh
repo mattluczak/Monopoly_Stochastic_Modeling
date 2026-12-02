@@ -1,10 +1,10 @@
 #!/bin/bash
 #$ -S /bin/bash
 #$ -cwd
+#$ -M mluczak2@nd.edu
 #$ -m abe
 #$ -pe smp 1
-# Select queue and GPU resources at submission, not in this script.
-# Optional: qsub -M YOUR_NETID@nd.edu ... for email notifications.
+
 set -euo pipefail
 
 if [[ $# -lt 3 || $# -gt 5 ]]; then
